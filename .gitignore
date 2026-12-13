@@ -1,0 +1,25 @@
+# Dependencies
+**/node_modules/
+**/vendor/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Build and local runtime files
+**/dist/
+**/storage/logs/*.log
+**/storage/framework/cache/data/
+**/storage/framework/sessions/
+**/storage/framework/testing/
+**/storage/framework/views/
+**/public/storage/
+*.sqlite
+*.sqlite-*
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
